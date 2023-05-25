@@ -19,7 +19,7 @@ In this mode, the AI model answers basic natural language prompt questions to th
 
 This mode of ESBMC-AI is triggered using the `fix-code` user chat mode command [1]. Once this mode is invoked, the AI model will be queried with a different message stack by changing the system and initial messages; as seen in the figure above, which shows the interactions between the _Solution Generation Mode_, and all other components of ESBMC-AI system [1]. As solution generation mode is used within the context of the `fix-code` command, the message stack is recreated at every invocation of the command [1]. The workflow of the command is as follows:
 
-* (B) The \code{fix-code} command is invoked, so the control changes from _(A) User Chat Mode_ to _(B) Solution Generation Mode_ [1].
+* (B) The `fix-code` command is invoked, so the control changes from _(A) User Chat Mode_ to _(B) Solution Generation Mode_ [1].
 * (B1) The source code of the program, along with the ESBMC output, is supplied to the AI engine. The AI engine is tasked with creating a solution such that the verification counterexample would be fixed. The source code is extracted from the response [1].
 * (B2) The source code solution is presented to ESBMC and then the fix code command verifies that there is no counterexample provided, in which case the solution is found [1]. If a counterexample is returned by ESBMC, then it is appended to the message stack of the solution generation mode, finally the AI model is asked to generate a solution once more [1]. The process will then repeat until a solution is found, or the maximum number of tries is reached [1].
 
