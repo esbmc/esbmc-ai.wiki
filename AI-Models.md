@@ -23,6 +23,8 @@ There are tokens that are replaced inside the `config_message` in order to inser
 
 ## Example
 
+Here is an example entry for the `ai_custom` field in the `config.json`:
+
 ```json
 "example-llm": {
       "max_tokens": 1024,
