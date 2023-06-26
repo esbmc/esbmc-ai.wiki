@@ -3,11 +3,18 @@
 Various different LLMs are supported by ESBMC-AI.
 
 ## OpenAI
+
+The following models require the `OPENAI_API_KEY` environment variable to be set.
+
 * `gpt-3.5-turbo`
 * `gpt-3.5-16k`
 * `gpt-4`
 * `gpt-4-32k`
+
 ## Technology Innovation Institute (TII)
+
+The following model requires the `HUGGINGFACE_API_KEY` environment variable to be set.
+
 * `falcon-7b`: (Prototype/WIP) Uses `text-generation-inference` on the backend.
 
 # Custom LLM
