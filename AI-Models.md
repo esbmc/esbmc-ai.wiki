@@ -29,8 +29,8 @@ Here is an example entry for the `ai_custom` field in the `config.json`:
 
 ```json
 "example-llm": {
-      "max_tokens": 1024,
-      "url": "www.example.com",
-      "config_message": "{history}\n{user_prompt}\n"
-    }
+  "max_tokens": 1024,
+  "url": "www.example.com",
+  "config_message": "{history}\n{user_prompt}\n"
+}
 ```
