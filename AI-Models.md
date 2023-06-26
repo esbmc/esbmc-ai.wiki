@@ -20,8 +20,8 @@ ESBMC-AI has support of custom AI. The config supports adding custom AI models t
 * All the values mentioned are dependent on the LLM that is implemented.
 
 There are tokens that are replaced inside the `config_message` in order to insert the conversation:
-* {history}: The previous messages sent by the AI model.
-* {user_prompt}: The last message of the user to the AI.
+* `{history}`: The previous messages sent by the AI model.
+* `{user_prompt}`: The last message of the user to the AI.
 
 ## Example
 
