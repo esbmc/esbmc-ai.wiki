@@ -4,6 +4,10 @@ This Wiki is dedicated to documenting the systems that power ESBMC-AI.
 
 ![ESBMC-AI Visual Abstract](https://github.com/Yiannis128/esbmc-ai/assets/9535618/ae011a95-32fd-4c11-8f4a-43d88acd9f11)
 
+# Notice
+
+**The project is in heavy development. There are daily changes that change the structure of the configuration files, along with features that are added/changed/removed regularly. The contents of this WIKI may be outdated.**
+
 # Resources
 
 * A New Era in Software Security: Towards Self-Healing Software via Large Language Models and Formal Verification [arXiv:2305.14752](https://arxiv.org/abs/2305.14752) [[PDF](https://arxiv.org/pdf/2305.14752), [other](https://arxiv.org/format/2305.14752)]
