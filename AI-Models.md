@@ -5,7 +5,7 @@ Various different LLMs are supported by ESBMC-AI.
 * `gpt-3.5-16k`
 * `gpt-4`
 * `gpt-4-32k`
-## TII
+## Technology Innovation Institute (TII)
 * `falcon-7b`: Uses `text-generation-inference` on the backend.
 
 # Custom LLM
