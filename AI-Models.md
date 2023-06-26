@@ -34,3 +34,5 @@ Here is an example entry for the `ai_custom` field in the `config.json`:
   "config_message": "{history}\n{user_prompt}\n"
 }
 ```
+
+In order to run this LLM configuration, the `ai_model` entry in the `config.json` needs to be set to `example-llm`. Alternatively, the argument `-m example-llm` can be passed to ESBMC-AI when running the program. The configuration entry also specifies that the maximum number of tokens that the model accepts is 1024, along with the URL describing its location and config message. The config message specified is simply the identity of the conversation. It does not manipulate the conversation at all.
