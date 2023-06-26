@@ -1,3 +1,15 @@
+Various different LLMs are supported by ESBMC-AI.
+
+## OpenAI
+* `gpt-3.5-turbo`
+* `gpt-3.5-16k`
+* `gpt-4`
+* `gpt-4-32k`
+## TII
+* `falcon-7b`: Uses `text-generation-inference` on the backend.
+
+# Custom LLM
+
 ESBMC-AI has support of custom AI. The config supports adding custom AI models that are text-generation-inference from Hugging Face. These are specified in config.json inside the `ai_custom` field. The `ai_model` field selects which AI model to use. If the AI model is chosen and does not exist built in, then the list inside `ai_custom` will be checked. This means that all the entries inside `ai_custom` must be unique and not match any of the built-in first class AI. When adding a `custom_ai` entry. The name of the AI will be the entry name. The entry takes three fields, `max_tokens`, `url`, and `config_message`:
 
 * The `max_tokens` are the acceptable max tokens that the AI can accept.
