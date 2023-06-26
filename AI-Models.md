@@ -1,4 +1,4 @@
-# Build-In LLMs
+# Built-In LLMs
 
 Various different LLMs are supported by ESBMC-AI.
 
