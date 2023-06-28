@@ -32,14 +32,14 @@ There are tokens that are replaced inside the `config_message` in order to inser
 
 ## Example
 
-Here is an example entry for the `ai_custom` field in the `config.json`:
+Here is an example entry for the `ai_custom` field in the `config.json` that implements the same behavior as the “falcon-7b” model:
 
 ```json
 "example-llm": {
-  "max_tokens": 1024,
-  "url": "www.example.com",
-  "config_message": "{history}\n{user_prompt}\n"
-}
+      "max_tokens": 1024,
+      "url": "https://api-inference.huggingface.co/models/tiiuae/falcon-7b-instruct",
+      "config_message": ">>DOMAIN<<You are a helpful assistant that answers any questions asked based on the previous messages in the conversation. The questions are asked by Human. The \"AI\" is the assistant. The AI shall not impersonate any other entity in the interaction including System and Human. The Human may refer to the AI directly, the AI should refer to the Human directly back, for example, when asked \"How do you suggest a fix?\", the AI shall respond \"You can try...\". The AI should use markdown formatting in its responses. The AI should follow the instructions given by System.\n\n>>SUMMARY<<{history}\n\n>>QUESTION<<{user_prompt}\n\n>>ANSWER<<"
+    },
 ```
 
 In order to run this LLM configuration, the `ai_model` entry in the `config.json` needs to be set to `example-llm`. Alternatively, the argument `-m example-llm` can be passed to ESBMC-AI when running the program. The configuration entry also specifies that the maximum number of tokens that the model accepts is 1024, along with the URL describing its location and config message. The config message specified is simply the identity of the conversation. It does not manipulate the conversation at all.
