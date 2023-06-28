@@ -7,7 +7,7 @@ Various different LLMs are supported by ESBMC-AI.
 The following models require the `OPENAI_API_KEY` environment variable to be set.
 
 * `gpt-3.5-turbo`
-* `gpt-3.5-16k`
+* `gpt-3.5-turbo-16k`
 * `gpt-4`
 * `gpt-4-32k`
 
