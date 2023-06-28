@@ -10,3 +10,11 @@
 3. [AI Models](https://github.com/Yiannis128/esbmc-ai/wiki/AI-Models)
     * [Built-In LLMs](https://github.com/Yiannis128/esbmc-ai/wiki/AI-Models#built-in-llms)
     * [Custom LLM](https://github.com/Yiannis128/esbmc-ai/wiki/AI-Models#custom-llm)
+
+# Advanced
+
+* [User Chat Mode](https://github.com/Yiannis128/esbmc-ai/wiki/User-Chat-Mode)
+
+# Documentation
+
+* [Architecture](https://github.com/Yiannis128/esbmc-ai/wiki/Architecture)
