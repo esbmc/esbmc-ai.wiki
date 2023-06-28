@@ -2,7 +2,7 @@ AI Augmented ESBMC processing. Passes the output from ESBMC to an AI model that 
 
 This Wiki is dedicated to documenting the systems that power ESBMC-AI.
 
-![ESBMC-AI Visual Abstract](https://github.com/Yiannis128/esbmc-ai/assets/9535618/ae011a95-32fd-4c11-8f4a-43d88acd9f11)
+![ESBMC-AI Virtual Abstract](https://github.com/Yiannis128/esbmc-ai/assets/9535618/6d68f4de-a76d-4e61-9036-e47c401ccfa5)
 
 # Notice
 
