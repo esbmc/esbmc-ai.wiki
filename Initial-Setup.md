@@ -1,6 +1,6 @@
 # Introduction
 
-ESBMC-AI can be used by downloading the source code and setting the configuration files as shown [below](https://github.com/Yiannis128/esbmc-ai/wiki/Initial-Setup#setup-source-code). In the future, there will be a PyPi package available.
+ESBMC-AI can be used by downloading the source code and setting the configuration files as shown [below](https://github.com/Yiannis128/esbmc-ai/wiki/Initial-Setup#setup-source-code). In the future, there will be a PyPi package available. There is a more detailed configuration guide available in the [Configuration](https://github.com/Yiannis128/esbmc-ai/wiki/Configuration) and [AI-Models](https://github.com/Yiannis128/esbmc-ai/wiki/AI-Models) wiki pages.
 
 # Setup Source Code
 
