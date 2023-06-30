@@ -1,3 +1,2 @@
-ESBMC-AI made by Yiannis Charalambous
-* https://yiannis-charalambous.com/
-* https://github.com/Yiannis128
+<p align="center">ESBMC-AI made by Yiannis Charalambous</p>
+<p align="center">• <a href="https://yiannis-charalambous.com/">https://yiannis-charalambous.com</a> • <a href="https://github.com/Yiannis128">https://github.com/Yiannis128</a> •</p>
