@@ -14,6 +14,8 @@
 # Advanced
 
 * [User Chat Mode](https://github.com/Yiannis128/esbmc-ai/wiki/User-Chat-Mode)
+* [Fix Code Mode](https://github.com/Yiannis128/esbmc-ai/wiki/Fix-Code-Mode)
+* [Optimize Code Mode](https://github.com/Yiannis128/esbmc-ai/wiki/Optimize-Code-Mode)
 
 # Documentation
 
