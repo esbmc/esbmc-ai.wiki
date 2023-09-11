@@ -24,9 +24,9 @@ Coming soon!
 
 ESBMC-AI can be invoked from the command-line, it only requires providing a `filename` to a source code file. Arguments provided are position dependent to the `filename` argument. Arguments before the `filename` will be handled by ESBMC-AI, while arguments after will be used by the backend ESBMC. The diagram below visualizes the layout:
 
+![Visualization of the layout](<assets/images/Command line guide.png>)
 
-
-## Basic
+## Basic Execution
 
 ESBMC-AI can be used to scan a file with default parameters like this:
 
@@ -34,25 +34,50 @@ ESBMC-AI can be used to scan a file with default parameters like this:
 ./esbmc_ai.py /path/to/source_code.c
 ```
 
-### ESBMC-AI Parameters
+The execution of the program can be configured from the `config.json`.
 
-Any parameters before the filename will be processed and consumed by ESBMC-AI.
-So in this case `-vr` will be consumed by ESBMC-AI, and ESBMC will not get any
+## ESBMC-AI Parameters
+
+As mentioned above, any parameters before the filename will be processed and consumed by ESBMC-AI. So in this case `-v` will be consumed by ESBMC-AI, and ESBMC will not get any
 arguments.
 
 ```bash
-./esbmc_ai.py -vr /path/to/source_code.c
+./esbmc_ai.py -v /path/to/source_code.c
 ```
 
-### Help
+## ESBMC Parameters
+
+Any parameters after the filename will be invoked by the backend ESBMC, they will have no effect on ESBMC-AI.
+
+```bash
+./esbmc_ai.py /path/to/source_code.c --nan-check
+```
+
+## View Help
+
+Basic help menu can be accessed with the `-h` or `--help` parameter.
 
 ```bash
 ./esbmc_ai.py -h
 ```
 
-### ESBMC Arguments
+### In-Chat Commands Help
 
-Below are some very useful arguments that can be passed to ESBMC:
+Type the following command when inside the chat to view the in-chat commands:
+
+```
+/help
+```
+
+Alternatively, they can be viewed by executing the following command from the command-line:
+
+```bash
+./esbmc-ai.py -c help
+```
+
+## ESBMC Useful Arguments
+
+Below are some very useful arguments that can be passed to ESBMC, they have been taken from ESBMC's help command:
 
 ```
 Property checking:
@@ -81,20 +106,4 @@ Property checking:
   --stack-limit bits (=-1)         check if stack limit is respected
   --error-label label              check if label is unreachable
   --force-malloc-success           do not check for malloc/new failure
-```
-
-Some examples of passing parameters to ESBMC:
-
-```
-./esbmc_ai.py /path/to/source_code.c --force-malloc-success --no-assertions --unwind 5
-```
-
-Basically, any arguments **after** the filename are passed directly to ESBMC.
-
-### In-Chat Commands Help
-
-Type the following command when inside the chat:
-
-```
-/help
 ```
