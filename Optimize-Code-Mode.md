@@ -1,4 +1,19 @@
-Optimize Code Mode is an experimental new mode added into ESBMC-AI that optimizes functions into smaller, more efficient forms.
+Optimize Code Mode (OCM) is an experimental new mode added into ESBMC-AI that optimizes functions into smaller, more efficient forms. The mode attempts to optimize the function as best as possible without changing the layout of the code, so ideally, it is a drop-in optimizer for C/C++ functions. OCM relies on the ClangAST backend developed for interacting with source code in order to ensure that the optimized code is partially equivalent with the original source code. OCM can be summarized as the following steps:
+
+1. Initialize a ClangAST instance for the old source code.
+2. Get all functions of the old source code.
+3. Split the task into each function, so each function will be optimized separately.
+4. For each function to optimize:
+    1. Optimize the function.
+    2. Initialize a ClangAST instance for the new source code.
+    3. Compare function signatures to ensure that they are equal. That is, the optimized new function should have the exact same signature as the old function signature.
+    4. Perform partial equivalence checking to ensure that the original and optimized functions are partially equivalent.
+    5. If equivalent, then perform step _i_ for the next function but with the optimized source code, such that the source code gets optimized as each function is optimized. If not, then retry from step _i_ for the same function without changing the original source code.
+5. Once all functions have been optimized, the whole source code should be optimized, the results are returned.
+
+## Partial Equivalence Checking
+
+The partial equivalence checking process uses ESBMC as the backend.
 
 # Configuration Options
 
