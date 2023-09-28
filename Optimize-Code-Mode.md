@@ -13,7 +13,15 @@ Optimize Code Mode (OCM) is an experimental new mode added into ESBMC-AI that op
 
 ## Partial Equivalence Checking
 
-The partial equivalence checking process uses ESBMC as the backend, along with a [function equivalence script](https://github.com/Yiannis128/esbmc-ai/blob/master/scripts/function_equivalence.c). The function equivalence script is responsible for programming ESBMC to check for the partial equivalence of the original and optimized functions. The term “partial equivalence” is used because it refers to the fact that checking for full equivalence in the input/output space is undecidable with certain programs (loops). The equivalence script is populated by the old and new source code (original source code and optimized source code, respectively). In order to not have any identifier and type clashes in the code, any declarations of types and identifiers in the two source code files are renamed, using the ClangAST backend. The terms "_\_old_" and "_\_new_" appended at the end. This change makes the code able to be included in a single C source code file that compiles.  
+The partial equivalence checking process uses ESBMC as the backend, along with a [function equivalence script](https://github.com/Yiannis128/esbmc-ai/blob/master/scripts/function_equivalence.c). The function equivalence script is responsible for programming ESBMC to check for the partial equivalence of the original and optimized functions. The term “partial equivalence” is used because it refers to the fact that checking for full equivalence in the input/output space is undecidable with certain programs (loops). The equivalence script is populated by the old and new source code (original source code and optimized source code, respectively). In order to not have any identifier and type clashes in the code, any declarations of types and identifiers in the two source code files are renamed, using the ClangAST backend. The terms "_\_old_" and "_\_new_" appended at the end. This change makes the code able to be included in a single C source code file that compiles.
+
+The following fields are inserted into the equivalence script in order to check the partial equivalence of the optimized function:
+
+* `function_old`: The original source code is inserted.
+* `function_new`: The new optimized source code is inserted.
+* `parameters_list`: Using ClangAST, the parameters for the functions are initialized and placed here. The same `__VERIFIER_nondet_X` is used for both function by assigning it to a common variable first.
+* `function_call_old` and `function_call_new`: The old function and new function invocation code is inserted here, respectively. The variables from `parameter_list` are also inserted. The results from the functions are inserted into a new variable.
+* `function_assert_old` and `function_assert_new`: The results from the functions are compared in this assert statement. Due to the nature of `__VERIFIER_nondet_X`, the entire input space of the function is explored, this means that if an input doesn't match an output, ESBMC will not successfully verify the source code.
 
 # Configuration Options
 
