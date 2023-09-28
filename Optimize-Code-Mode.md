@@ -13,7 +13,7 @@ Optimize Code Mode (OCM) is an experimental new mode added into ESBMC-AI that op
 
 ## Partial Equivalence Checking
 
-The partial equivalence checking process uses ESBMC as the backend.
+The partial equivalence checking process uses ESBMC as the backend, along with a [function equivalence script](https://github.com/Yiannis128/esbmc-ai/blob/master/scripts/function_equivalence.c). The function equivalence script is responsible for programming ESBMC to check for the partial equivalence of the original and optimized functions.
 
 # Configuration Options
 
