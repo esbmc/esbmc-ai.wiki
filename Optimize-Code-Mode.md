@@ -13,7 +13,7 @@ Optimize Code Mode (OCM) is an experimental new mode added into ESBMC-AI that op
 
 ## Partial Equivalence Checking
 
-The partial equivalence checking process uses ESBMC as the backend, along with a [function equivalence script](https://github.com/Yiannis128/esbmc-ai/blob/master/scripts/function_equivalence.c). The function equivalence script is responsible for programming ESBMC to check for the partial equivalence of the original and optimized functions.
+The partial equivalence checking process uses ESBMC as the backend, along with a [function equivalence script](https://github.com/Yiannis128/esbmc-ai/blob/master/scripts/function_equivalence.c). The function equivalence script is responsible for programming ESBMC to check for the partial equivalence of the original and optimized functions. The term “partial equivalence” is used because it refers to the fact that checking for full equivalence in the input/output space is undecidable with certain programs (loops). The equivalence script is populated by the old and new source code (original source code and optimized source code, respectively). In order to not have any identifier and type clashes in the code, any declarations of types and identifiers in the two source code files are renamed, using the ClangAST backend. The terms "_\_old_" and "_\_new_" appended at the end. This change makes the code able to be included in a single C source code file that compiles.  
 
 # Configuration Options
 
