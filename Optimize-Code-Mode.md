@@ -25,7 +25,11 @@ The following fields are inserted into the equivalence script in order to check 
 
 # Configuration Options
 
-Currently, there are no configuration options that this mode supports.
+The mode can be configured with the following options.
+
+## Array expansion
+
+* `array_expansion`: Defines the continuous memory that arrays and pointers should be initialized to. The current system is very limited, in the future, work needs to be done to resolve the limitations of function parameter pointers being only continuous memory.
 
 # Unsupported C/C++ Language Features
 
