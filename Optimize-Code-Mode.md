@@ -35,10 +35,5 @@ The mode can be configured with the following options.
 
 Currently, the following C/C++ language features are not supported by Optimize Code Mode. The list might be incomplete.
 
-* Typedefs: They are not renamed
-* Classes
-* Primitive Type Pointers \*1
-* Primitive Type Arrays   \*1
-
-## Notes
-* \*1 Need to come up with strategy of how to expand into `__VERIFIER_nondet_x`, for example, max/min array size, perhaps configurable in config.
+* Typedefs: They are not renamed.
+* Classes: No support at all.
