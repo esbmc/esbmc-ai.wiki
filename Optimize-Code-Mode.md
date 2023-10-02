@@ -29,7 +29,11 @@ The mode can be configured with the following options.
 
 ## Array expansion
 
-* `array_expansion`: Defines the continuous memory that arrays and pointers should be initialized to. The current system is very limited, in the future, work needs to be done to resolve the limitations of function parameter pointers being only continuous memory.
+`array_expansion` defines the continuous memory that arrays and pointers should be initialized to. The current system is very limited, in the future, work needs to be done to resolve the limitations of function parameter pointers being only continuous memory.
+
+## Init Max Depth
+
+`init_max_depth` defines the max depth that structs will be initialized into. After a pointer is encountered beyond depth, a `NULL` value will be assigned.
 
 # Unsupported C/C++ Language Features
 
