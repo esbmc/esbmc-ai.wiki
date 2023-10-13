@@ -35,6 +35,12 @@ The mode can be configured with the following options.
 
 `init_max_depth` defines the max depth that structs will be initialized into. After a pointer is encountered beyond depth, a `NULL` value will be assigned.
 
+## Partial Equivalence Check Mode
+
+`partial_equivalence_check` defines the mode that the resulting value of the optimized and original result are checked. The following options are available:
+* `basic`
+* `deep`
+
 # Unsupported C/C++ Language Features
 
 Currently, the following C/C++ language features are not supported by Optimize Code Mode. The list might be incomplete.
