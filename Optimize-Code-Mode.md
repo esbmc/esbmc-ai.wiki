@@ -38,8 +38,8 @@ The mode can be configured with the following options.
 ## Partial Equivalence Check Mode
 
 `partial_equivalence_check` defines the mode that the resulting value of the optimized and original result are checked. The following options are available:
-* `basic`
-* `deep`
+* `basic`: Performs a basic equality check of the original and optimized result – `assert(result_old == result_new);`. This method is basic in its nature, however, it is the fastest method.
+* `deep`: Will traverse the original and optimized result depth first and perform equality checks. This ensures that the entire struct is checked. When a pointer is encountered, it will dereference it and explore its elements. If it is an array, then the array elements will be explored depth first as well. The depth of initialization and width of array exploration are defined in the config by the values `init_max_depth` and `array_expansion` respectively.
 
 # Unsupported C/C++ Language Features
 
