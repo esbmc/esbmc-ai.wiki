@@ -46,4 +46,4 @@ The mode can be configured with the following options.
 Currently, the following C/C++ language features are not supported by Optimize Code Mode. The list might be incomplete.
 
 * Typedefs: They are not renamed.
-* Classes: No support at all.
+* No C++ Features supported: Classes, Templates, etc.
