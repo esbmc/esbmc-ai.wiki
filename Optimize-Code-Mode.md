@@ -41,6 +41,10 @@ The mode can be configured with the following options.
 * `basic`: Performs a basic equality check of the original and optimized result – `assert(result_old == result_new);`. This method is basic in its nature, however, it is the fastest method.
 * `deep`: Will traverse the original and optimized result depth first and perform equality checks. This ensures that the entire struct is checked. When a pointer is encountered, it will dereference it and explore its elements. If it is an array, then the array elements will be explored depth first as well. The depth of initialization and width of array exploration are defined in the config by the values `init_max_depth` and `array_expansion` respectively.
 
+# Limitations of Partial Equivalence Checking
+
+TBD
+
 # Unsupported C/C++ Language Features
 
 Currently, the following C/C++ language features are not supported by Optimize Code Mode. The list might be incomplete.
