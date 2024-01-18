@@ -10,6 +10,10 @@ The `.env` file is necessary as it's used for storing API keys and specifying th
 
 The `config.json` file contains various different config entries for customizing the behavior of ESBMC-AI.
 
+## Template Values
+
+TBD
+
 ## Dynamic Prompts
 
 TBD
