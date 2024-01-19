@@ -16,4 +16,6 @@ TBD
 
 ## Dynamic Prompts
 
+### Available Scenarios
+
 TBD
