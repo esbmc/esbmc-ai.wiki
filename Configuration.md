@@ -4,7 +4,19 @@ There are two files that ESBMC-AI uses to store configuration data. The `.env` f
 
 # Environment Configuration
 
+<!--
+ESBMC-AI can use a .env file with environment variables inside to specify API keys, and also the location of the JSON config file. There is a template `.env.example` file provided that can be used as a starting point for creating the `.env` file. The template can be found [here](https://github.com/Yiannis128/esbmc-ai/blob/master/.env.example). Alternatively, ESBMC-AI can be invoked with the following environment files directly, and will not need to look into the `.env` file.
+
+ESBMC-AI be configured with the following environment variables:
+-->
+
 The `.env` file is necessary as it's used for storing API keys and specifying the location of ESBMC-AI's JSON config file. There is a template `.env.example` file provided that can be used as a starting point for creating the `.env` file. The template can be found [here](https://github.com/Yiannis128/esbmc-ai/blob/master/.env.example).
+
+The following variables are accepted:
+
+* `OPENAI_API_KEY`: API key for interacting with OpenAI services.
+* `HUGGINGFACE_API_KEY`: API key for interacting with Hugging Face services.
+* `ESBMC_AI_CFG_PATH`: Location of ESBMC AI configuration file. This can be a relative or absolute path to ESBMC-AI JSON config.
 
 # JSON Configuration
 
