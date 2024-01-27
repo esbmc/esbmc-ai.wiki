@@ -4,11 +4,11 @@ There are two files that ESBMC-AI uses to store configuration data. The `.env` f
 
 # Environment Configuration
 
-The `.env` file is necessary as it's used for storing API keys and specifying the location of ESBMC-AI's JSON config file. There is a template `.env.example` file provided that can be used as a starting point for creating the `.env` file.
+The `.env` file is necessary as it's used for storing API keys and specifying the location of ESBMC-AI's JSON config file. There is a template `.env.example` file provided that can be used as a starting point for creating the `.env` file. The template can be found [here](https://github.com/Yiannis128/esbmc-ai/blob/master/.env.example).
 
 # JSON Configuration
 
-The `config.json` file contains various different config entries for customizing the behavior of ESBMC-AI. Generally, these options are not secret, as compared to the ENV configuration. So, the JSON configuration is shareable.
+The `config.json` file contains various different config entries for customizing the behavior of ESBMC-AI. Generally, these options are not secret, as compared to the ENV configuration. So, the JSON configuration is shareable. The default configuration state can be found [here](https://github.com/Yiannis128/esbmc-ai/blob/master/config.json).
 
 ## Config Fields
 
@@ -65,10 +65,14 @@ Chat modes config describes the system messages, and initial prompts that are go
 
 ## Template Values
 
-TBD
+Template values are used in the config to specify locations where data should be placed. The following values are accepted:
+
+**TBD**
 
 ## Dynamic Prompts
 
+Cite paper
+
 ### Available Scenarios
 
-TBD
+**TBD**
