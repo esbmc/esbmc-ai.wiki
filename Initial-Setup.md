@@ -43,6 +43,14 @@ pipenv lock -d
 pipenv shell
 ```
 
+Now that the project has been set up. You can install using the build script to generate the files:
+
+```sh
+./build.sh
+```
+
+Then run `pip install dst/<wheel-file-name>`. Alternatively, you can directly run ESBMC-AI from the project instead of installing it, by calling the script `./esbmc-ai`, however, this may yield unexpected behavior if called from a different directory. For general usage, it is recommended to install.
+
 ESBMC-AI is now on your system, however, it requires additional components to be setup. Follow the instructions in [Additional Setup](#additional-setup) to complete the setup process.
 
 # Additional Setup
