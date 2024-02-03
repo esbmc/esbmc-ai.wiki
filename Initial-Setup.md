@@ -18,7 +18,7 @@ Alternatively, PipX can be used to install in an isolated environment:
 pipx install esbmc-ai
 ```
 
-Now ESBMC-AI can be invoked with the following command:
+Now, ESBMC-AI can be invoked with the following command:
 
 ```sh
 esbmc-ai ...
@@ -62,7 +62,7 @@ ESBMC-AI can be invoked from the command-line, it only requires providing a `fil
 ESBMC-AI can be used to scan a file with default parameters like this:
 
 ```bash
-./esbmc_ai.py /path/to/source_code.c
+esbmc-ai /path/to/source_code.c
 ```
 
 The execution of the program can be configured from the `config.json`.
@@ -73,7 +73,7 @@ As mentioned above, any parameters before the filename will be processed and con
 arguments.
 
 ```bash
-./esbmc_ai.py -v /path/to/source_code.c
+esbmc-ai -v /path/to/source_code.c
 ```
 
 ## ESBMC Parameters
@@ -81,7 +81,7 @@ arguments.
 Any parameters after the filename will be invoked by the backend ESBMC, they will have no effect on ESBMC-AI.
 
 ```bash
-./esbmc_ai.py /path/to/source_code.c --nan-check
+esbmc-ai /path/to/source_code.c --nan-check
 ```
 
 ## View Help
@@ -89,7 +89,7 @@ Any parameters after the filename will be invoked by the backend ESBMC, they wil
 Basic help menu can be accessed with the `-h` or `--help` parameter.
 
 ```bash
-./esbmc_ai.py -h
+./esbmc-ai -h
 ```
 
 ### In-Chat Commands Help
@@ -103,7 +103,7 @@ Type the following command when inside the chat to view the in-chat commands:
 Alternatively, they can be viewed by executing the following command from the command-line:
 
 ```bash
-./esbmc-ai.py -c help
+esbmc-ai -c help
 ```
 
 ## ESBMC Useful Arguments
