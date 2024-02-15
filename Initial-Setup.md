@@ -26,22 +26,30 @@ esbmc-ai ...
 
 ESBMC-AI is now installed on your system, however, it requires additional components to be setup. Follow the instructions in [Additional Setup](#additional-setup) to complete the setup process.
 
-# Setup Source Code
+# Setup Source Code (For Development & Use)
 
 The following steps detail how to set up ESBMC-AI from the source code. After going into the project root folder, the following steps should be followed:
 
 1. Install required Python modules:
 
 ```sh
-pip3 install -dr requirements.txt
+pip install -dr requirements.txt
 ```
 Alternatively, use `pipenv` to install into an environment.
 
 ```sh
 pipenv shell
 pipenv lock -d
-pipenv shell
+pipenv sync -d
 ```
+
+The following script can be used to launch ESBMC-AI:
+
+```sh
+./esbmc-ai
+```
+
+## Building Dist Package
 
 Now that the project has been set up. You can install using the build script to generate the files:
 
@@ -49,15 +57,15 @@ Now that the project has been set up. You can install using the build script to 
 ./build.sh
 ```
 
-Then run `pip install ./dist/<wheel-file-name>`. Alternatively, you can directly run ESBMC-AI from the project instead of installing it, by calling the script `./esbmc-ai`, however, this may yield unexpected behavior if called from a different directory. For general usage, it is recommended to install.
+Then run `pip install ./dist/<wheel-file-name>`. Alternatively, you can directly run ESBMC-AI from the project instead of installing it, by calling the script `./esbmc-ai`, however, this may yield unexpected behavior if called from a different directory. For non-development usage, it is recommended to install.
 
-ESBMC-AI is now on your system, however, it requires additional components to be setup. Follow the instructions in [Additional Setup](#additional-setup) to complete the setup process.
+**ESBMC-AI is now on your system, however, it requires additional components to be setup. Follow the instructions in [Additional Setup](#additional-setup) to complete the setup process.**
 
 # Additional Setup
 
-**ESBMC:** ESBMC-AI does not come with the original ESBMC software. In order to use ESBMC-AI you must download ESBMC. Download the [ESBMC](http://esbmc.org/) executable or build from [source](https://github.com/esbmc/esbmc). The location of ESBMC can be customized through the config JSON, however, the default location will be `~/.local/bin` on Linux and macOS, **on Windows it needs to be set explicitly**.
+* **ESBMC:** ESBMC-AI does not come with the original ESBMC software. In order to use ESBMC-AI you must download ESBMC. Download the [ESBMC](http://esbmc.org/) executable or build from [source](https://github.com/esbmc/esbmc). The location of ESBMC can be customized through the config JSON, however, the default location will be `~/.local/bin` on Linux and macOS, **on Windows it needs to be set explicitly**.
 
-**The environment variables need to now be setup that ESBMC-AI uses, along with the JSON config. The details can be accessed [here](https://github.com/Yiannis128/esbmc-ai/wiki/Configuration).**
+* **Configure ESBMC-AI:** The environment variables need to now be setup that ESBMC-AI uses, along with the JSON config. The details can be accessed in the [Configuration Wiki Page](https://github.com/Yiannis128/esbmc-ai/wiki/Configuration).
 
 # Usage
 
