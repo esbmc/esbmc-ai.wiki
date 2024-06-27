@@ -4,6 +4,8 @@ This Wiki is dedicated to documenting the systems that power ESBMC-AI.
 
 ![ESBMC-AI Virtual Abstract](https://github.com/Yiannis128/esbmc-ai/assets/9535618/6d68f4de-a76d-4e61-9036-e47c401ccfa5)
 
+![ESBMC-AI Framework](https://github.com/esbmc/esbmc-ai/blob/master/docs/images/esbmc-ai_framework.png)
+
 # Notice
 
 **The project is in heavy development. There are daily changes that change the structure of the configuration files, along with features that are added/changed/removed regularly. The contents of this WIKI may be outdated.**
