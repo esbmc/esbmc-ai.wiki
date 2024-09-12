@@ -23,3 +23,25 @@ ESBMC-AI has support of custom AI. The config supports adding custom AI models t
 * The `server_type`, currently only `ollama` is supported so every entry should have this key/value pair. However, in the future, as more server types are added, this field will be used to determine what server to use.
 * The `max_tokens` are the acceptable max tokens that the AI can accept.
 * The `url` is the server URL and port where the LLM server is hosted in.
+
+### Example
+
+```json
+"ai_model": "mixtral:8x22b",
+"ai_custom": {
+	"llama3.1:70b": {
+	"server_type": "ollama",
+	"url": "localhost:11434",
+	"max_tokens": 128000
+	},
+	"falcon2:11b": {
+	"server_type": "ollama",
+	"url": "localhost:11434",
+	"max_tokens": 8192
+	},
+	"mixtral:8x22b": {
+	"server_type": "ollama",
+	"url": "localhost:11434",
+	"max_tokens": 64000
+}
+```
